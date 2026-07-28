@@ -67,7 +67,6 @@ body {
     box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.08), 0 18px 45px rgba(0, 0, 0, 0.35);
 }
 
-/* Added: button styling for the PDF download action */
 .download-btn {
     border: 1px solid rgba(56, 189, 248, 0.3);
     background: rgba(56, 189, 248, 0.08);
